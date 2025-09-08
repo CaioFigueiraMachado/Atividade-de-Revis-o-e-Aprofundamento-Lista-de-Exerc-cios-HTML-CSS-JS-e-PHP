@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    background: #f5f5f5;
+}
+
+/* Formulário */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #28a745;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background: #218838;
+}
+
+.required {
+    color: red;
+}
+
+/* Página de confirmação */
+.feedback {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    display: inline-block;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    width: 90%;
+}
+
+.feedback h2 {
+    color: hsl(134, 61%, 41%);
+}
+
+a {
+    text-decoration: none;
+    color: hsl(134, 61%, 41%);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    body {
+        margin: 20px;
+    }
+
+    form, .feedback {
+        width: 100%;
+        padding: 15px;
+    }
+
+    input[type="submit"] {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 10px;
+    }
+
+    form, .feedback {
+        padding: 10px;
+    }
+
+    input[type="submit"] {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

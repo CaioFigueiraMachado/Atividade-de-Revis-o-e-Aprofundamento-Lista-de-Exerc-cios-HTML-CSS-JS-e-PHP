@@ -1,0 +1,148 @@
+/* Fonte e fundo */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(to bottom right, #e0f0ff, #c0e0ff);
+    margin: 0;
+    padding: 0;
+    color: #0a1f44;
+}
+
+/* Container centralizado */
+.container {
+    max-width: 520px;
+    margin: 60px auto;
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 100, 0.12);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+}
+
+/* Título principal */
+h1 {
+    color: #034078;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    margin: 12px 0 6px;
+    font-weight: 600;
+    color: #045a8d;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #5dade2;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #1f618d;
+    box-shadow: 0 0 8px rgba(31, 97, 141, 0.3);
+    outline: none;
+}
+
+/* Botão principal */
+button {
+    background-color: #1f618d;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #145a86;
+    transform: translateY(-2px);
+}
+
+/* Ícones e ilustrações */
+.illustration {
+    margin-top: 25px;
+    font-size: 45px;
+}
+
+.icon-calendar {
+    font-size: 55px;
+    margin-bottom: 25px;
+    color: #1f618d;
+}
+
+/* Botões de link */
+.btn-voltar {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 18px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-voltar:hover {
+    background-color: #2874a6;
+    transform: translateY(-2px);
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 100, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #1f618d;
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #d6eaf8;
+}
+
+tr:hover {
+    background-color: #a9cce3;
+    transition: background 0.3s ease;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 25px;
+    }
+    
+    .buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
